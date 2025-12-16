@@ -307,7 +307,7 @@ const App: React.FC = () => {
   }
 
   return (
-    <div className={`min - h - screen ${isScreenshotMode ? 'bg-white' : 'bg-gradient-to-b from-amber-300 to-amber-500 pb-20'} `}>
+    <div className={`min-h-screen ${isScreenshotMode ? 'bg-white' : 'bg-gradient-to-b from-amber-300 to-amber-500 pb-20'}`}>
 
       {/* Screenshot Mode Top Controls */}
       {isScreenshotMode && (
@@ -316,13 +316,13 @@ const App: React.FC = () => {
             <div className="bg-gray-800 text-white rounded-full p-1 flex shadow-2xl pointer-events-auto">
               <button
                 onClick={() => setScreenshotTab('cover')}
-                className={`px - 4 py - 2 rounded - full font - bold text - sm transition - all ${screenshotTab === 'cover' ? 'bg-white text-gray-900' : 'text-gray-400'} `}
+                className={`px-4 py-2 rounded-full font-bold text-sm transition-all ${screenshotTab === 'cover' ? 'bg-white text-gray-900' : 'text-gray-400'}`}
               >
                 CAPA
               </button>
               <button
                 onClick={() => setScreenshotTab('grid')}
-                className={`px - 4 py - 2 rounded - full font - bold text - sm transition - all ${screenshotTab === 'grid' ? 'bg-white text-gray-900' : 'text-gray-400'} `}
+                className={`px-4 py-2 rounded-full font-bold text-sm transition-all ${screenshotTab === 'grid' ? 'bg-white text-gray-900' : 'text-gray-400'}`}
               >
                 CARTELA
               </button>
@@ -457,9 +457,9 @@ const App: React.FC = () => {
 const NavButton: React.FC<{ active: boolean, onClick: () => void, icon: React.ReactNode, label: string }> = ({ active, onClick, icon, label }) => (
   <button
     onClick={onClick}
-    className={`flex flex - col items - center gap - 1 transition - colors ${active ? 'text-yellow-600' : 'text-gray-400 hover:text-gray-600'} `}
+    className={`flex flex-col items-center gap-1 transition-colors ${active ? 'text-yellow-600' : 'text-gray-400 hover:text-gray-600'}`}
   >
-    <div className={`p - 1 rounded - lg ${active ? 'bg-yellow-100' : ''} `}>
+    <div className={`p-1 rounded-lg ${active ? 'bg-yellow-100' : ''}`}>
       {React.cloneElement(icon as React.ReactElement<any>, { size: 24 })}
     </div>
     <span className="text-xs font-bold">{label}</span>
